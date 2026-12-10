@@ -50,8 +50,7 @@ My goal is to continue growing as a technology professional while exploring the 
 ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-C74634?style=for-the-badge&logo=oracle&logoColor=white)
 ![Base44](https://img.shields.io/badge/Base44-8B5CF6?style=for-the-badge)
 ![Botpress](https://img.shields.io/badge/Botpress-7C6EE6?style=for-the-badge&logo=botpress&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
 
 ## 🔍 Areas of Interest
 
