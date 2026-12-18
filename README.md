@@ -114,6 +114,12 @@ An interactive music discovery website that helps users explore music based on t
 **Focus:** Music Discovery · Mood-Based Recommendations · UI/UX Design · Responsive Web Development
 
 
+## 🌸 .MAISON BEAUTY — Salon Management Application
+
+A modern salon management application designed to simplify daily salon operations. MAISON BEAUTY helps salon managers manage walk-in queues, record sales and transactions, track staff and promoter commissions, and organise beauty services through a user-friendly digital platform.
+
+**Focus:** Salon Management · React · TypeScript · UI/UX Design · Queue Management · Sales Tracking · Commission Management
+
 ## 🎓 Certifications & Learning
 
 - Google AI Essentials Specialization
